@@ -572,15 +572,16 @@ checksum = "2f3a9f18d041e6d0e102a0a46750538147e5e8992d3b4873aaafee2520b00ce3"
 
 [[package]]
 name = "popamp-plugin-api"
-version = "1.0.0"
-source = "git+https://github.com/popamp/popamp-plugin-api?branch=main#476a1ab7114733d30109822dc0592919f7f6c0c6"
+version = "2.0.0"
+source = "git+https://github.com/popamp/popamp-plugin-api?branch=api-2#e1ebd3fa7e5ad5bae767006ba795784388fd2484"
 dependencies = [
  "serde",
+ "serde_json",
 ]
 
 [[package]]
 name = "popamp-plugin-lotus"
-version = "1.0.0"
+version = "2.0.0"
 dependencies = [
  "extism-pdk",
  "popamp-plugin-api",
