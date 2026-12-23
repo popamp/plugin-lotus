@@ -17,11 +17,11 @@ player makes every GPU call, so it needs no permissions.
 You need Popamp Plus, or any build with visualizers
 (`cargo build --release --features visualizers`).
 
-**From the Gallery** (Popamp 0.8.0 or newer, Linux and Windows): in
+**From the Gallery** (Popamp 1.6.0 or newer, Linux and Windows): in
 Popamp open Options > Gallery, find Lotus Bloom and install it. Updates
 come the same way.
 
-**As a package** (Popamp 0.7.0 or newer, Linux), from
+**As a package** (Popamp 1.6.0 or newer, Linux), from
 [apt.popamp.app](https://apt.popamp.app) on Debian and Ubuntu or from the
 [openSUSE and Fedora repository](https://github.com/popamp/popamp/blob/main/docs/building.md#opensuse-and-fedora):
 
